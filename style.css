@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+}
+header{
+    background: rgb(202, 47, 20);
+    height: 60px;
+    width:100% ;
+}
+main{
+    background: yellow;
+    flex: 1;
+
+}
+footer{
+    background: purple;
+    height: 50px;
+    width: 100%;
+}
+.caja_mayor{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    
+}
+h1{
+    color:whitesmoke
+}
+li{
+    list-style: none;
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+}
+a:hover{
+    color: black;
+   
+}
+
