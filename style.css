@@ -7,7 +7,12 @@ body{
     display: flex;
     flex-direction: column;
     height: 100vh;
-
+    }
+body{
+    object-fit: cover;
+    background-blend-mode: darken;
+    background: url(/IMG/juanchis.webp) center center / cover no-repeat;
+    background-position: center center;
 }
 header{
     background: rgb(202, 47, 20);
@@ -15,12 +20,12 @@ header{
     width:100% ;
 }
 main{
-    background: yellow;
+    background: cyan;
     flex: 1;
 
 }
 footer{
-    background: purple;
+    background: gray;
     height: 50px;
     width: 100%;
 }
@@ -32,19 +37,28 @@ footer{
     
 }
 h1{
-    color:whitesmoke
+    color:black
 }
 li{
     list-style: none;
+    text-align: center;
     
 }
 a{
     text-decoration: none;
     color: black;
-    margin-right: 20px;
-}
-a:hover{
-    color: black;
+    margin-right: 35px;
    
 }
-
+a:hover{
+    color: blue
+   
+}
+li{
+    list-style: none;
+    text-align: center;
+}
+span{
+    text-decoration: none;
+    margin-right: 40px;
+}
