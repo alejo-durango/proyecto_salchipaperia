@@ -1,0 +1,123 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* SCROLL SUAVE */
+html {
+  scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+/* HEADER */
+header {
+  background: red;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* NAV */
+header nav {
+  margin-top: 10px;
+}
+
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* SECCIONES */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* INICIO */
+#inicio {
+  background: yellow;
+}
+
+/* MENÚ */
+#menu .card {
+  background: white;
+  border: 2px solid black;
+  margin: 15px auto;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+}
+
+#menu .card button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#menu .card button:hover {
+  background: black;
+}
+
+/* CARRITO */
+#carrito {
+  background: #f5f5f5;
+}
+
+#carrito ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+/* CONTACTO */
+#contacto input,
+#contacto textarea {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+}
+
+/* EXTRAS */
+#extras input {
+  padding: 10px;
+  margin: 10px;
+}
+
+#extras button {
+  padding: 10px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#extras button:hover {
+  background: black;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Salchi-Locura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <h1>Salchi-Locura</h1>
+  <p>¡La locura de las salchipapas!</p>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</header>
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#menu">Menú</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#extras">Extras</a>
+  </nav>
+<!-- INICIO -->
+ 
+<section id="inicio">
+  <h2>Bienvenido</h2>
+  <p>Disfruta las mejores salchipapas con sabor único</p>
+  <img src="./IMG/logo_salchi-locura.jpeg" alt="salchipapas">
+</section>
+
+
+
+<!-- MENÚ -->
+<section id="menu">
+  <h2>Menú</h2>
+
+  <div class="card">
+    <h3>Clásica</h3>
+    <p>$8.000</p>
+    <button onclick="agregar('Clásica',8000)">Agregar</button>
+  </div>
+
+  <div class="card">
+    <h3>Especial</h3>
+    <p>$12.000</p>
+    <button onclick="agregar('Especial',12000)">Agregar</button>
+  </div>
+
+  <div class="card">
+    <h3>Mixta</h3>
+    <p>$15.000</p>
+    <button onclick="agregar('Mixta',15000)">Agregar</button>
+  </div>
+
+  <div class="card">
+    <h3>Bebidas</h3>
+    <p>$3.000</p>
+    <button onclick="agregar('Bebida',3000)">Agregar</button>
+  </div>
+</section>
+
+<!-- CARRITO -->
+<section id="carrito">
+  <h2>🛒 Pedido</h2>
+  <ul id="lista"></ul>
+  <p>Total: $<span id="total">0</span></p>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+  <h2>Nosotros</h2>
+  <p>Somos un negocio local enfocado en brindar comida rápida deliciosa y accesible.</p>
+  <p><b>Misión:</b> Satisfacer a nuestros clientes con calidad.</p>
+  <p><b>Visión:</b> Ser la mejor salchipapería de la ciudad.</p>
+</section>
+
+
+<!-- EXTRA JS -->
+<section id="extras">
+  <h2>Calculadora de Precio</h2>
+  <input type="number" id="cantidad" placeholder="Cantidad">
+  <button onclick="calcular()">Calcular</button>
+  <p id="resultado"></p>
+</section>
+
+<footer>
+  <footer>
+        <span>Telefono: 318 5687509</span>
+        <span>WhatsApp<a class="whatsapp-link" href="//wa.me/573226552317" target="_blank"> +57 322 655 2317</a></span>
+        <span>Email: <a class="Email-link" acomercial@systemplus.com.co</a></span>
+        <span>INSTRAGRAM<a href="https://instagram.com/systemplusbugavalle" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+        </a></span>
+        <span>FACEBOOK<a href="https://facebook.com/SystemPlusBuga" target="_blank">
+        <i class="fa-brands fa-facebook"></i>
+        </a></span>
+    </footer>
+    <p>© 2026 Salchi-Locura</p>
+</footer>
+
+<script src="scrip.js"></script>
+</body>
+</html>
