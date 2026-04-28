@@ -14,19 +14,30 @@ html {
 body {
   font-family: Arial, sans-serif;
   background: #ffffff;
+  background: url("IMG/fondo_trans.jpeg") no-repeat;
+  background-position:center ;
+  background-size: cover;
+  background-attachment: fixed;
+  object-fit: cover;
 }
+
 
 /* HEADER */
 header {
   background: red;
   color: white;
+  
+
   text-align: center;
   padding: 20px;
   position: sticky;
   top: 0;
   z-index: 1000;
+  opacity: 0.90;
 }
-
+.logo{
+  position: right;
+}
 /* NAV */
 header nav {
   margin-top: 10px;
@@ -52,10 +63,12 @@ section {
 /* INICIO */
 #inicio {
   background: yellow;
+  opacity: 0.90;
 }
 
 /* MENÚ */
 #menu .card {
+  background: url(./IMG/ESPECIAL.jpg);
   background: white;
   border: 2px solid black;
   margin: 15px auto;
@@ -63,15 +76,21 @@ section {
   width: 250px;
   border-radius: 10px;
 }
+img{
+  width: 150px;
+  height: 150px;
+  border-radius: 20px ;
+}
 
 #menu .card button {
   background: red;
   color: white;
   border: none;
-  padding: 10px;
+  padding: 20px;
   cursor: pointer;
   margin-top: 10px;
 }
+
 
 #menu .card button:hover {
   background: black;
@@ -100,6 +119,7 @@ section {
 #extras input {
   padding: 10px;
   margin: 10px;
+  
 }
 
 #extras button {
