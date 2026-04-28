@@ -1,43 +1,102 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Salchi-Locura</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="caja_mayor">
-            <h1>SALCHILOCURA</h1>
-            </div>
-       
-           
-        </div>
-    </header>
-    <main>
-        <div>
-            <li>
-                <a href="#">Inicio</a>
-                <a href="#">Reservacion</a>
-                <a href="#">Menu</a>
-                <a href="#">Adicionales</a>
-                <a href="#">Bebidas</a>
-                <a href="#">Pagos</a>
-                <a href="#">contactos</a>
-    </main>
-    <footer>
-        <span>Telefono: 315 3487933     </span>
-        <span>    Whatsapp: <a class="whatsapp-link" href="//wa.me/573153487933" target="_blank">+57 3153487933</a></span>
+
+<!-- HEADER -->
+<header>
+  <img src="./IMG/logo_salchi-locura.jpeg" alt="logo">
+  <h1>Salchi-Locura</h1>
+  <p>¡La locura de las salchipapas!</p>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</header>
+
+<!-- INICIO -->
  
-        <span> Instagram: <a class="Instragram-link" href="https://instagram.com/systemplusbugavalle" target="_blank">System plus buga</a></span>
+<section id="inicio">
+  <h2>Bienvenido</h2>
+  <p>Disfruta las mejores salchipapas con sabor único</p>
+ 
+</section>
+
+
+
+<!-- MENÚ -->
+<section id="menu">
+  <h2>Menú</h2>
+
+  <div class="card">
+    <h3>Clásica</h3>
+    <p>$8.000</p>
+    <img src="./IMG/MADURO.jpg" alt="">
+    <button onclick="agregar('Clásica',8000)">Agregar</button>
+  </div>
+
+  <div class="card">
+    <h3>Especial</h3>
+    <p>$12.000</p>
+    <img src="./IMG/COSTILLA.jpg" alt="">
+    <button onclick="agregar('Especial',12000)">Agregar</button>
+  </div>
+
+  <div class="card">
+    <h3>Mixta</h3>
+    <img src="./IMG/ESPECIAL.jpg" alt="">
+    <p>$15.000</p>
+    <button onclick="agregar('Mixta',15000)">Agregar</button>
+  </div>
+
+  <div class="card">
+    <h3>Bebidas</h3>
+    <img src="./IMG/bebidas.jpg" alt="fondo">
+    <p>$3.000</p>
+    <button onclick="agregar('Bebida',3000)">Agregar</button>
+  </div>
+</section>
+
+<!-- CARRITO -->
+<section id="carrito">
+  <h2>🛒 Pedido</h2>
+  <ul id="lista"></ul>
+  <p>Total: $<span id="total">0</span></p>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+  <h2>Nosotros</h2>
+  <p>Somos un negocio local enfocado en brindar comida rápida deliciosa y accesible.</p>
+  <p><b>Misión:</b> Satisfacer a nuestros clientes con calidad.</p>
+  <p><b>Visión:</b> Ser la mejor salchipapería de la ciudad.</p>
+</section>
+
+
+<!-- EXTRA JS -->
+<section id="extras">
+  <h2>Calculadora de Precio</h2>
+  <input type="number" id="cantidad" placeholder="Cantidad">
+  <button onclick="calcular()">Calcular</button>
+  <p id="resultado"></p>
+</section>
+
+<footer>
+  <footer>
+        <span>Telefono: 318 5687509</span>
+        <span>WhatsApp<a class="whatsapp-link" href="//wa.me/573226552317" target="_blank"> +57 322 655 2317</a></span>
+        <span>Email: <a class="Email-link" acomercial@systemplus.com.co</a></span>
+        <span>INSTRAGRAM<a href="https://instagram.com/systemplusbugavalle" target="_blank">
         <i class="fa-brands fa-instagram"></i>
-        
-        <span>Facebook: <a class="Facebook-link" href="https://facebook.com/SystemPlusBuga" target="_blank">System plus</a></span>
+        </a></span>
+        <span>FACEBOOK<a href="https://facebook.com/SystemPlusBuga" target="_blank">
         <i class="fa-brands fa-facebook"></i>
         </a></span>
-    
     </footer>
-    
+    <p>© 2026 Salchi-Locura</p>
+</footer>
+
+<script src="scrip.js"></script>
 </body>
 </html>
